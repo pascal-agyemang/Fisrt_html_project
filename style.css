@@ -1,0 +1,132 @@
+body{
+    background-image:url(/images/bg1.JPG);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navbar img{
+    display:flex;
+    float:left;
+    width:50px;
+    height:50px;
+    margin-top:10px;
+    margin-left:7.5rem;
+}
+
+.navbar p{
+    display: flex;
+    color:white;
+    font-size: 25px; 
+    padding-left: 10px;
+    margin-top: 20px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.navbar{
+    display: flex;
+}
+
+.links{
+    display:flex;
+    gap:50px;
+    align-items:center;
+    margin-left: 50px;
+    margin-top: 10px;
+    align-items: right;
+    
+    
+}
+
+.links a{
+    display: flex;
+    color:rgb(255, 255, 255);
+    font-size:17px;
+    margin-top: -15px;
+    
+    
+}
+
+a:hover{
+    color:rgb(255, 234, 0);
+}
+#salute{
+    text-align:left;
+    color:white;
+    margin-top:150px;
+    font-size:65px;
+    line-height:1.5;
+    padding-left:65px;
+}
+
+.intro{
+    text-align:left;
+    color:white;
+    margin-top:20px;
+    font-size:17px;
+    padding-left:65px;
+    width:700px;
+    font-family:times new roman, Helvetica, sans-serif;
+    margin-top: -40px;
+}
+
+
+#engineer{
+    text-align:left;
+    color:rgb(0, 149, 255);
+    font-size:50px;
+    line-height:1.5;
+    margin-top:-55px;
+    padding-left:65px;
+}
+
+#description{
+    text-align:left;
+    color:white;
+    font-size:17px;
+    line-height:1.5;
+    margin-top:-30px;
+    width:600px;
+    font-family:times new roman, Helvetica, sans-serif;
+    padding-left:65px;
+}
+
+#engineer-image{
+    display:flex;
+    border-radius:50px;
+    margin-top: -35rem;
+    padding-right:20px;
+    width: 550px;
+    height: 600px;
+   
+}
+
+#image-container{
+    display:flex;
+    float:right;
+    margin-right: 100px;
+    
+    
+   
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+    align-items:left;
+    padding-top:20px;
+    filter:brightness(0) invert(1);
+    
+    margin-left:130px;
+}
+
+
+.icons img{
+    width:25px;
+    height:25px;
+    padding-top:10px;
+    filter:brightness(0) invert(1);
+    margin-top: -30px;
+}
